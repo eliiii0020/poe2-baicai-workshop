@@ -1,6 +1,6 @@
 # Cabbage Forge / 白菜工坊 — Path of Exile 2 (流放之路2) Windows Companion & Web Toolkit
 
-> **Always Free · Windows 10 / 11 · Official Website: [https://www.poe2ggg.com](https://www.poe2ggg.com/)**  
+> **Windows 10 / 11 · Official Website: [https://www.poe2ggg.com](https://www.poe2ggg.com/)**  
 > **Desktop App Guide & Download: [https://www.poe2ggg.com/modules/desktop_patch/index.html](https://www.poe2ggg.com/modules/desktop_patch/index.html)**
 
 > [!NOTE]
@@ -14,7 +14,6 @@
 
 <!-- RELEASE-META-START -->
 - **Current Version / 当前正式版:** `v1.0.6` (Published `2026-12-14`)
-- **Price / 授权价格:** 100% Free / 永久免费
 - **Windows Installer (`.exe`):** [`baicai-workshop-1.0.6-setup.exe`](https://www.poe2ggg.com/download/baicai-workshop-1.0.6-setup.exe) (`19.84 MB`)
   - `SHA-256`: `734ae39ec27a6d4649a1fa37ada751bec89b2f48a964388498023e3ad7d70abd`
 - **Portable Archive (`.zip`):** [`baicai-workshop-1.0.6.zip`](https://www.poe2ggg.com/download/baicai-workshop-1.0.6.zip) (`35.21 MB`)

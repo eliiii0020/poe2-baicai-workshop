@@ -3,9 +3,9 @@
 > 官网正版入口：[https://www.poe2ggg.com/](https://www.poe2ggg.com/)  
 > 桌面端详解与下载：[https://www.poe2ggg.com/modules/desktop_patch/index.html](https://www.poe2ggg.com/modules/desktop_patch/index.html)
 
-## 1. 《流放之路 2》（POE2）白菜工坊是什么工具？收费吗？
+## 1. 《流放之路 2》（POE2）白菜工坊是什么工具？
 
-白菜工坊（Cabbage Forge，域名 `poe2ggg.com`）是一款面向《流放之路 2》玩家的**永久免费**网页工具平台与 Windows 桌面辅助软件，全部功能均无付费订阅或会员门槛：
+白菜工坊（Cabbage Forge，域名 `poe2ggg.com`）是一款面向《流放之路 2》玩家的网页工具平台与 Windows 桌面辅助软件：
 
 - **网页端工具**：在线掉落过滤器编辑器、成品过滤器分享广场、掉落语音包试听与下载、高精度模拟做装器与做装广场、每小时实时更新的通货与传奇物价排行、正则搜索生成器、物品/词缀/天赋图鉴。
 - **Windows 桌面软件（白菜工坊 / Cabbage Forge Workshop）**：提供游戏内掉落与装备物价补丁、国际服内置市集汉化、高价值词缀高亮、过滤器每日自动按最新物价更新、200+ 物品图片标注、游戏字体替换、祭坛过滤器与便捷按键宏。

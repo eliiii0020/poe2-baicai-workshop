@@ -3,9 +3,9 @@
 > Official Website: [https://www.poe2ggg.com/](https://www.poe2ggg.com/)  
 > Desktop App Guide & Download: [https://www.poe2ggg.com/modules/desktop_patch/index.html](https://www.poe2ggg.com/modules/desktop_patch/index.html)
 
-## 1. What is Cabbage Forge (Cabbage Forge Workshop) and is it free?
+## 1. What is Cabbage Forge (Cabbage Forge Workshop)?
 
-Cabbage Forge (`poe2ggg.com`) is a **100% free** community-built toolkit for **Path of Exile 2 (POE2)** comprising web utilities and a Windows desktop companion app:
+Cabbage Forge (`poe2ggg.com`) is a community-built toolkit for **Path of Exile 2 (POE2)** comprising web utilities and a Windows desktop companion app:
 
 - **Web Toolkit**: Visual loot filter editor, community filter sharing, custom drop voice packs, interactive crafting simulator with affix spawn weights and recursive fallback scripts, hourly live currency & unique price rankings, map/vendor regex builder, and searchable item/modifier/passive atlases.
 - **Windows Desktop Companion (`Cabbage Forge Workshop`)**: In-game drop and tooltip price overlay, international client built-in market Chinese localization, high-value modifier highlighting, daily live-price loot filter auto-updater, 200+ item icon label overlays, custom font patch, Ritual altar filter, and key macros.
