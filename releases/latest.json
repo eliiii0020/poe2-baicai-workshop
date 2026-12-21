@@ -1,20 +1,20 @@
 {
   "name": "白菜工坊 (Cabbage Forge Workshop)",
-  "version": "1.0.6",
-  "publishedAt": "2026-12-14T13:47:27.870393+00:00",
+  "version": "1.0.10",
+  "publishedAt": "2026-12-21T20:47:30.785137+00:00",
   "website": "https://www.poe2ggg.com/",
   "guidePage": "https://www.poe2ggg.com/modules/desktop_patch/index.html",
   "installer": {
-    "name": "baicai-workshop-1.0.6-setup.exe",
-    "url": "https://www.poe2ggg.com/download/baicai-workshop-1.0.6-setup.exe",
-    "size": 20802009,
-    "sha256": "734ae39ec27a6d4649a1fa37ada751bec89b2f48a964388498023e3ad7d70abd"
+    "name": "baicai-workshop-1.0.10-setup.exe",
+    "url": "https://www.poe2ggg.com/download/baicai-workshop-1.0.10-setup.exe",
+    "size": 22573173,
+    "sha256": "b0e5be19684afc55da76f485cf1b39589c9de05aa78d72d1ff5b172ce0727173"
   },
   "portable": {
-    "name": "baicai-workshop-1.0.6.zip",
-    "url": "https://www.poe2ggg.com/download/baicai-workshop-1.0.6.zip",
-    "size": 36915952,
-    "sha256": "cf039f8fd18e4b8536cddba53bb1820f3c63aa9b3ed0374987a3a2a55e6dccae"
+    "name": "baicai-workshop-1.0.10.zip",
+    "url": "https://www.poe2ggg.com/download/baicai-workshop-1.0.10.zip",
+    "size": 40595441,
+    "sha256": "26ef66a5fec46b5471c00abf6813f2917ad81b78241728f997908d3152367525"
   },
   "sourceCodeOpen": false
 }
