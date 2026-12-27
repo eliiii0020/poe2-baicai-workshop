@@ -13,16 +13,16 @@
 ## Official Latest Release & SHA-256 Verification / 官方最新正式版与校验
 
 <!-- RELEASE-META-START -->
-- **Current Version / 当前正式版:** `v1.0.16` (Published `2026-12-26`)
-- **Windows Installer (`.exe`):** [`baicai-workshop-1.0.16-setup.exe`](https://www.poe2ggg.com/download/baicai-workshop-1.0.16-setup.exe) (`27.07 MB`)
-  - `SHA-256`: `a3c7cf26e84a50260f2d45dfbacdfdd34bfe14d3c3ae0f5489baf7bfe6e18ddd`
-- **Portable Archive (`.zip`):** [`baicai-workshop-1.0.16.zip`](https://www.poe2ggg.com/download/baicai-workshop-1.0.16.zip) (`49.66 MB`)
-  - `SHA-256`: `98bc68ed034eb66b31df6a6bad75fe55d3a977190790a080e6e007c014e56bec`
+- **Current Version / 当前正式版:** `v1.0.17` (Published `2026-12-27`)
+- **Windows Installer (`.exe`):** [`baicai-workshop-1.0.17-setup.exe`](https://www.poe2ggg.com/download/baicai-workshop-1.0.17-setup.exe) (`27.11 MB`)
+  - `SHA-256`: `3bdda4e4d03159d414f40bda7108a1c037eb22e8ab4bbd1a2b184cc40b41d08a`
+- **Portable Archive (`.zip`):** [`baicai-workshop-1.0.17.zip`](https://www.poe2ggg.com/download/baicai-workshop-1.0.17.zip) (`49.78 MB`)
+  - `SHA-256`: `534c5d0fc6d65650fd748afafc0fd7ea80427d17af0c1faf52f00742c7e9ff90`
 
 Verify your downloaded installer in Windows PowerShell before launching:
 
 ```powershell
-Get-FileHash .\baicai-workshop-1.0.16-setup.exe -Algorithm SHA256
+Get-FileHash .\baicai-workshop-1.0.17-setup.exe -Algorithm SHA256
 ```
 <!-- RELEASE-META-END -->
 
